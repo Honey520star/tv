@@ -82,7 +82,7 @@ CCTV17,http://hwottcdn.ln.chinamobile.com/PLTV/11/224/3221227552/index.m3u8
 兵团卫视,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227726/index.m3u8?servicetype=1
 兵团卫视,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227464/index.m3u8?servicetype=1
 4K频道,#genre#
-CTV4K,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227623/index.m3u8?servicetype=1
+CCTV4K,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227623/index.m3u8?servicetype=1
 CCTV16,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227709/index.m3u8?servicetype=1
 北京卫视,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227629/index.m3u8?servicetype=1
 北京卫视,http://zteottcdn.ln.chinamobile.com/PLTV/11/224/3221227656/index.m3u8?servicetype=1
